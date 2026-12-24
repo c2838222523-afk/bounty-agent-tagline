@@ -3,7 +3,8 @@
 
 Final revision (chen picked this version in discussion): three short beats,
 agent does the building and winning, owner just sleeps. 30 characters,
-well under the 140 limit, and the last beat is the hook.
+well under the 140 limit, and the last beat is the hook. Verified locally:
+prints exactly "It builds. It wins. You sleep." (30 characters).
 """
 
 import os
